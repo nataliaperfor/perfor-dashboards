@@ -149,11 +149,12 @@ function renderAjuda(){document.getElementById('ajuda').innerHTML=
  '<li><span class="step">4</span>No Google Sheets: Arquivo > Compartilhar > Publicar na web > escolha a aba e o formato <code>CSV</code> > Publicar. Copie o link.</li>'+
  '<li><span class="step">5</span>Aqui no painel, clique em <b>Atualizar da planilha</b> e cole esse link (fica salvo no seu navegador). Pronto, o painel lê a planilha.</li>'+
  '</ol>'+
- '<h3>Colocar no ar (Netlify)</h3>'+
+ '<h3>Atualizar o painel no GitHub (só quando o arquivo mudar)</h3>'+
  '<ol>'+
- '<li><span class="step">1</span>Entre em <code>netlify.com</code> e faça login.</li>'+
- '<li><span class="step">2</span>Arraste o arquivo <code>index.html</code> pra área de deploy ("drag and drop").</li>'+
- '<li><span class="step">3</span>O Netlify gera um link fixo. Esse é o link que você manda pro time.</li>'+
+ '<li><span class="step">1</span>Só é preciso quando muda o painel em si (visual novo, cliente novo). Pros dados da semana use a planilha acima, o GitHub não entra nisso.</li>'+
+ '<li><span class="step">2</span>No GitHub, entre no repositório <code>perfor-dashboards</code> e navegue até a pasta do arquivo (ex: <code>clientes/zalmy</code>).</li>'+
+ '<li><span class="step">3</span>Clique em <b>Add file, Upload files</b> e arraste o <code>index.html</code> novo, mesmo nome. Ele substitui o antigo.</li>'+
+ '<li><span class="step">4</span>Escreva uma mensagem e clique em <b>Commit changes</b>. Em 1 a 2 minutos o link atualiza sozinho.</li>'+
  '</ol>'+
  '<h3>Atalho rápido</h3><p>Se quiser só dar uma olhada na hora, sem planilha, clique em <b>Carregar CSV</b> e jogue o arquivo. Isso vale só pra sua tela naquele momento, não muda pro time.</p>'+
  '<h3>Como ler</h3><p><b>Resumo:</b> semáforo por produto (verde pode anunciar, amarelo grade furada, vermelho quase esgotado). <b>Grade cor x tamanho:</b> a cor certa pra anunciar. <b>Comparar datas:</b> quanto o estoque caiu de uma semana pra outra, que é o que girou. <b>Ver data</b> lá em cima troca a foto que você está olhando.</p>';}
