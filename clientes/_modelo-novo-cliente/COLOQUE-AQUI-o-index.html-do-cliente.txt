@@ -1,0 +1,1 @@
+Duplique esta pasta, renomeie com o nome do cliente e coloque o index.html do painel dele aqui.
